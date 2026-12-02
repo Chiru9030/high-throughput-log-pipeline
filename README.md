@@ -9,6 +9,14 @@ A production-grade, concurrency-safe **Log Ingestion, WAL Recovery, PII Redactio
 
 ---
 
+## Live Demo & Screenshot
+
+![LogPulse Live Telemetry Demo](docs/demo.gif)
+
+![LogPulse Dashboard Screenshot](docs/screenshot.png)
+
+---
+
 ## Architecture
 
 ```mermaid
